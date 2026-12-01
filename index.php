@@ -1,5 +1,7 @@
-<?php 
+<?php
 require_once __DIR__ . '/includes/init.php';
+
+exigir_login();
 
 $produtos = $pdo->query('SELECT * FROM produtos ORDER BY nome')->fetchAll();
 
@@ -42,6 +44,7 @@ require_once __DIR__ . '/includes/header.php';
         <?php endforeach; ?>
     </table>
 <?php endif; ?>
+
 <?php
-require_once __DIR__ . '/includes/footer.php'; 
+require_once __DIR__ . '/includes/footer.php'
 ?>

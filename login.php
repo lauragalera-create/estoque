@@ -31,6 +31,8 @@ $titulo = 'Entrar';
 require __DIR__ . '/includes/header.php';
 ?>
 
+<p class="subtitulo">Bem-vinda de volta! Faça login para acessar o estoque.</p>
+
 <form method="post" class="formulario">
     <?= campo_csrf() ?>
     <label>Usuário
